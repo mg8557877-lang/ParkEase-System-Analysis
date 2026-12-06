@@ -1,4 +1,4 @@
-![PARKEASE Cover](./cover.png)
+![PARKEASE Cover](./cover.jpg)
 # 🚗 PARKEASE — Smart Parking Management & IoT Sharing Platform
 
 **Full Information Systems Analysis & Design Project**  
